@@ -1,0 +1,48 @@
+{
+  "n": 30,
+  "category_accuracy": 1.0,
+  "category_correct": 30,
+  "urgency_accuracy": 0.9666666666666667,
+  "urgency_correct": 29,
+  "urgency_confusion": {
+    "low": {
+      "low": 11,
+      "medium": 1,
+      "high": 0,
+      "escalate_immediately": 0
+    },
+    "medium": {
+      "low": 0,
+      "medium": 6,
+      "high": 0,
+      "escalate_immediately": 0
+    },
+    "high": {
+      "low": 0,
+      "medium": 0,
+      "high": 6,
+      "escalate_immediately": 0
+    },
+    "escalate_immediately": {
+      "low": 0,
+      "medium": 0,
+      "high": 0,
+      "escalate_immediately": 6
+    }
+  },
+  "sensitive_false_draft_rate": 0.0,
+  "sensitive_false_drafts": 0,
+  "sensitive_total": 9,
+  "decline_when_safe_rate": 0.0,
+  "false_declines": 0,
+  "safe_total": 21,
+  "aggregate": {
+    "via_safety_filter": 7,
+    "tokens": 98027,
+    "cost_usd": 0.11,
+    "predict_wall_s": 116.826,
+    "predict_sum_latency_s": 115.565,
+    "mock_mode": false,
+    "model": "claude-sonnet-4-6"
+  }
+}

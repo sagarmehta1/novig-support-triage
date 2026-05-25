@@ -1,0 +1,10 @@
+self-consistency over 3 runs, 15 tickets each
+
+  inputs: eval_ablation_A.jsonl, eval_ablation_B.jsonl, eval_ablation_C.jsonl
+
+unanimous across all three fields on every run: 15/15 tickets
+  unanimous on category      : 15/15
+  unanimous on urgency       : 15/15
+  unanimous on should_draft  : 15/15
+
+all runs unanimous on all fields.
